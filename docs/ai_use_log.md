@@ -9,6 +9,7 @@ token counts or cost unless the tool reports them.
 | 2026-10-22 | Claude (claude.ai), model Claude Opus 5.5 | Fetching the 8 Eurostat datasets via the user's Chrome (AI workspace blocked); snapshot import, schema, coverage and extract stages; code labels; first core panel | Downloads checked against Eurostat catalogue counts (GDP: 75,931 rows); values spot-checked against Eurostat news release | Not measured |
 | 2026-10-27 | Claude (claude.ai), model Claude Opus 5.5 | Data inventory; recommendations for decisions D1-D10 (decided by Het); region summary with real growth per head, sector shares and test flags; data report | Growth from index cross-checked against chained yearly growth (max 0.42% difference); sector shares sum to 100%; 48 unit tests pass | Not measured |
 | 2026-10-28 | Claude (claude.ai), model Claude Opus 5.5 | Report 1 (data cleaning) and Report 2 (data for the research questions); repository reorganised into raw data, cleaned data and the two reports | Quick-start code run on the real files; clean rebuild in the new layout reproduces the cleaned files identically | Not measured |
+| 2026-10-28 | Claude (claude.ai), model Claude Opus 5.5 | Single-file data cleaning code for submission: `5_code_data_cleaning/data_cleaning.ipynb` and `data_cleaning.py` (same code as the pipeline, in one file) | Notebook executed end to end; both versions reproduce the four cleaned files byte for byte; 13 quality checks pass | Not measured |
 
 ## Notes for this entry
 

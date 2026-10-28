@@ -11,7 +11,8 @@ pipeline that prepared it. Every value comes from Eurostat and can be traced bac
 | [`2_cleaned_data/`](2_cleaned_data/) | The analysis-ready data: 244 EU regions x 2000-2024 | [README](2_cleaned_data/README.md) |
 | [`3_report_data_cleaning/`](3_report_data_cleaning/) | **Report 1:** how the data was cleaned and checked, with the evidence files | [Report 1](3_report_data_cleaning/REPORT_1_DATA_CLEANING.md) |
 | [`4_report_data_for_research_questions/`](4_report_data_for_research_questions/) | **Report 2:** which data matters for our research questions and how to use it | [Report 2](4_report_data_for_research_questions/REPORT_2_DATA_FOR_RESEARCH_QUESTIONS.md) |
-| `config/`, `src/`, `scripts/`, `tests/` | The data preparation pipeline (Python) | this README, below |
+| [`5_code_data_cleaning/`](5_code_data_cleaning/) | **The data cleaning code** as one notebook and one script: raw data in, cleaned data out | [Notebook](5_code_data_cleaning/data_cleaning.ipynb) |
+| `config/`, `src/`, `scripts/`, `tests/` | The full data preparation pipeline (Python), with tests and evidence files | this README, below |
 | `docs/` | Decision log, data dictionary, AI-use log | [Decision log](docs/decision_log.md) |
 
 **Team members analysing the data:** read Report 2, then use the two files `2_cleaned_data/core_panel_wide.csv`
@@ -27,7 +28,10 @@ and `2_cleaned_data/region_summary.csv`.
 
 ## Rebuild the cleaned data
 
-Requires Python 3.11 or newer.
+Quickest way: run the notebook `5_code_data_cleaning/data_cleaning.ipynb`, or
+`python 5_code_data_cleaning/data_cleaning.py` (needs only pandas).
+
+Full pipeline with tests and evidence files (requires Python 3.11 or newer):
 
 ```bash
 python -m venv .venv
