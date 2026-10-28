@@ -1,0 +1,96 @@
+{
+  "n_rows": 42409,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "unit",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "unit",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "unit",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 1,
+      "values": [
+        "THS"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 1755,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "2000",
+    "max": "2024",
+    "n_distinct": 25
+  },
+  "values": {
+    "n_with_value": 42409,
+    "n_empty": 0,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 0
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "10/02/26 11:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "<none>": 39092,
+      "p": 2676,
+      "b": 542,
+      "e": 99
+    },
+    "letters": {
+      "b": 542,
+      "e": 99,
+      "p": 2676
+    }
+  },
+  "geo": {
+    "n_distinct": 1755,
+    "codes_by_level": {
+      "nuts3": 1165,
+      "nuts2": 244,
+      "outside_scope": 205,
+      "nuts1": 92,
+      "country": 27,
+      "nuts1_extra_regio": 7,
+      "nuts2_extra_regio": 7,
+      "nuts3_extra_regio": 7,
+      "aggregate_or_other": 1
+    }
+  },
+  "labels": {
+    "unit": {
+      "THS": "Thousand"
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "n_rows": 218088,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "age",
+    "unit",
+    "sex",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "age",
+    "unit",
+    "sex",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "age",
+    "unit",
+    "sex",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "age": {
+      "n_distinct": 6,
+      "values": [
+        "Y15-19",
+        "Y15-24",
+        "Y15-29",
+        "Y20-24",
+        "Y20-29",
+        "Y25-29"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 1,
+      "values": [
+        "PC"
+      ],
+      "truncated": false
+    },
+    "sex": {
+      "n_distinct": 3,
+      "values": [
+        "F",
+        "M",
+        "T"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 512,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "1999",
+    "max": "2025",
+    "n_distinct": 27
+  },
+  "values": {
+    "n_with_value": 161822,
+    "n_empty": 56266,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 0
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "10/09/26 23:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "<none>": 98899,
+      "u": 75425,
+      "b": 20257,
+      "bu": 18379,
+      "d": 2625,
+      "bd": 1180,
+      "du": 909,
+      "bdu": 414
+    },
+    "letters": {
+      "b": 40230,
+      "d": 5128,
+      "u": 95127
+    }
+  },
+  "geo": {
+    "n_distinct": 512,
+    "codes_by_level": {
+      "nuts2": 256,
+      "outside_scope": 136,
+      "nuts1": 92,
+      "country": 27,
+      "aggregate_or_other": 1
+    }
+  },
+  "labels": {
+    "age": {
+      "Y15-19": "From 15 to 19 years",
+      "Y15-24": "From 15 to 24 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y20-24": "From 20 to 24 years",
+      "Y20-29": "From 20 to 29 years",
+      "Y25-29": "From 25 to 29 years"
+    },
+    "unit": {
+      "PC": "Percentage"
+    },
+    "sex": {
+      "F": "Females",
+      "M": "Males",
+      "T": "Total"
+    }
+  }
+}

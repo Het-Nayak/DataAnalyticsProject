@@ -1,0 +1,127 @@
+{
+  "n_rows": 47422,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "unit",
+    "sex",
+    "age",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "unit",
+    "sex",
+    "age",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "unit",
+    "sex",
+    "age",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 1,
+      "values": [
+        "NR"
+      ],
+      "truncated": false
+    },
+    "sex": {
+      "n_distinct": 3,
+      "values": [
+        "T",
+        "F",
+        "M"
+      ],
+      "truncated": false
+    },
+    "age": {
+      "n_distinct": 1,
+      "values": [
+        "TOTAL"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 532,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "1990",
+    "max": "2025",
+    "n_distinct": 36
+  },
+  "values": {
+    "n_with_value": 47422,
+    "n_empty": 0,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 0
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "28/08/26 23:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "<none>": 45568,
+      "b": 931,
+      "p": 387,
+      "e": 331,
+      "ep": 163,
+      "be": 33,
+      "bep": 9
+    },
+    "letters": {
+      "b": 973,
+      "e": 536,
+      "p": 559
+    }
+  },
+  "geo": {
+    "n_distinct": 532,
+    "codes_by_level": {
+      "nuts2": 259,
+      "outside_scope": 145,
+      "nuts1": 94,
+      "country": 27,
+      "aggregate_or_other": 3,
+      "nuts1_not_regionalised": 2,
+      "nuts2_not_regionalised": 2
+    }
+  },
+  "labels": {
+    "unit": {
+      "NR": "Number"
+    },
+    "sex": {
+      "T": "Total",
+      "F": "Females",
+      "M": "Males"
+    },
+    "age": {
+      "TOTAL": "Total"
+    }
+  }
+}

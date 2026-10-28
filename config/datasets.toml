@@ -1,0 +1,218 @@
+# Pipeline configuration: the single source of truth for what the pipeline downloads and checks.
+#
+# status values:
+#   "verified-code" = dataset code seen in official Eurostat publications or documentation
+#   "unverified"    = plausible candidate; the acquire stage confirms or rejects it (404 = not found)
+#
+# Nothing in this file is a confirmed team decision unless the decision log says so.
+
+[project]
+name = "EU regional convergence (Project C)"
+# Decision D4 (proposed, not confirmed): harmonise every year to one NUTS version.
+nuts_reference_version = "NUTS2024"
+# Decision D1 (proposed, not confirmed): fixed EU-27 panel. Eurostat uses EL for Greece.
+countries = [
+  "AT", "BE", "BG", "CY", "CZ", "DE", "DK", "EE", "EL", "ES", "FI", "FR", "HR", "HU",
+  "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK",
+]
+# Optional reference list of NUTS2 codes for the chosen NUTS version (CSV with a column named "code").
+# Build it once from Eurostat's NUTS classification file; see README section "NUTS reference list".
+nuts_reference_file = "_external/nuts2_reference.csv"
+
+[api]
+base_url = "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1"
+timeout_seconds = 300
+user_agent = "eu-convergence-student-project/0.1 (Constructor University)"
+
+# ---------------------------------------------------------------------------
+# Candidate datasets. Whole datasets are downloaded (no server-side filter) so the
+# raw snapshot is the complete source table and filters stay visible in code.
+# ---------------------------------------------------------------------------
+
+[[datasets]]
+code = "nama_10r_2gdp"
+title = "Gross domestic product (GDP) at current market prices by NUTS 2 region"
+indicator_group = "gdp"
+status = "verified-code"
+enabled = true
+purpose = "GDP per head levels (EUR and PPS) for sigma-convergence and initial income"
+
+[[datasets]]
+code = "nama_10r_2gvagr"
+title = "Real growth of regional GDP / GVA by NUTS 2 region (volume)"
+indicator_group = "gdp"
+status = "verified-code"
+enabled = true
+purpose = "Real growth for beta-convergence; exact measure and units to be confirmed by the schema stage"
+
+[[datasets]]
+code = "lfst_r_lfu3rt"
+title = "Unemployment rates by sex, age and NUTS 2 region (%)"
+indicator_group = "labour"
+status = "verified-code"
+enabled = true
+purpose = "Youth unemployment (15-24, 15-29) and total unemployment"
+
+[[datasets]]
+code = "yth_empl_110"
+title = "Youth unemployment rate by sex, age and NUTS 2 region"
+indicator_group = "labour"
+status = "verified-code"
+enabled = true
+purpose = "Alternative youth unemployment source; team chooses one of this or lfst_r_lfu3rt"
+
+[[datasets]]
+code = "lfst_r_lfe2emprt"
+title = "Employment rates by sex, age and NUTS 2 region (%)"
+indicator_group = "labour"
+status = "verified-code"
+enabled = true
+purpose = "Employment conditions for grouping and EDA"
+
+[[datasets]]
+code = "nama_10r_3empers"
+title = "Employment (thousand persons) by NUTS 3 region (includes NUTS2 aggregates, by NACE)"
+indicator_group = "structure"
+status = "verified-code"
+enabled = true
+purpose = "Sector structure (employment shares by NACE section)"
+
+[[datasets]]
+code = "demo_r_d2jan"
+title = "Population on 1 January by age, sex and NUTS 2 region"
+indicator_group = "population"
+status = "verified-code"   # confirmed in Eurostat catalogue 2026-10-22: 1990-2025, 4.67 million values
+enabled = true
+# Full table is by single year of age (very large). Only age = TOTAL is downloaded (all sexes).
+# SDMX key order freq.unit.sex.age.geo confirmed from the structure file.
+server_side_key = "A...TOTAL."
+purpose = "Population for weighting and size; acquisition confirms whether the code exists"
+
+[[datasets]]
+code = "nama_10r_3popgdp"
+title = "Average annual population used for regional GDP (NUTS 3, includes NUTS2)"
+indicator_group = "population"
+status = "verified-code"   # confirmed in Eurostat catalogue 2026-10-22: 2000-2024
+enabled = true
+purpose = "Denominator consistent with GDP per head; acquisition confirms whether the code exists"
+
+# ---------------------------------------------------------------------------
+# Coverage targets: one region-by-year matrix per entry. Filters use dimension
+# codes exactly as they appear in the SDMX-CSV columns. Unknown dimensions or
+# values stop the run with a clear error rather than returning an empty matrix.
+# ---------------------------------------------------------------------------
+
+[[coverage]]
+name = "gdp_pps_per_head"
+dataset = "nama_10r_2gdp"
+filters = { freq = "A", unit = "PPS_EU27_2020_HAB" }
+
+[[coverage]]
+name = "gdp_eur_per_head"
+dataset = "nama_10r_2gdp"
+filters = { freq = "A", unit = "EUR_HAB" }
+
+[[coverage]]
+name = "youth_unemp_15_24_lfs"
+dataset = "lfst_r_lfu3rt"
+filters = { freq = "A", isced11 = "TOTAL", sex = "T", age = "Y15-24", unit = "PC" }
+
+[[coverage]]
+name = "youth_unemp_15_24_yth"
+dataset = "yth_empl_110"
+filters = { freq = "A", sex = "T", age = "Y15-24", unit = "PC" }
+
+[[coverage]]
+name = "employment_rate_20_64"
+dataset = "lfst_r_lfe2emprt"
+filters = { freq = "A", sex = "T", age = "Y20-64", unit = "PC" }
+
+[[coverage]]
+name = "gdp_real_growth"
+dataset = "nama_10r_2gvagr"
+filters = { freq = "A", na_item = "B1GQ", unit = "PCH_PRE" }
+
+[[coverage]]
+name = "population_avg_for_gdp"
+dataset = "nama_10r_3popgdp"
+filters = { freq = "A", unit = "THS" }
+
+[[coverage]]
+name = "population_1jan_total"
+dataset = "demo_r_d2jan"
+filters = { freq = "A", unit = "NR", sex = "T", age = "TOTAL" }
+
+[[coverage]]
+name = "employment_total_persons"
+dataset = "nama_10r_3empers"
+filters = { freq = "A", unit = "THS", wstatus = "EMP", nace_r2 = "TOTAL" }
+
+# ---------------------------------------------------------------------------
+# Core panel: the small analysis-ready file. One indicator per entry, fully filtered.
+# Regions: only the NUTS 2024 codes present in the GDP table (reference dataset below).
+# ---------------------------------------------------------------------------
+[core_settings]
+region_reference = "nama_10r_2gdp"
+# Years kept in the core panel: the window where official NUTS2 GDP exists (labour data 1999 and 2025 left out)
+first_year = 2000
+last_year = 2024
+
+[[core]]
+indicator = "gdp_pps_per_head"
+label = "GDP per head, PPS (EU27 from 2020)"
+dataset = "nama_10r_2gdp"
+filters = { freq = "A", unit = "PPS_EU27_2020_HAB" }
+
+[[core]]
+indicator = "gdp_pps_index_eu100"
+label = "GDP per head in PPS, % of EU27 average"
+dataset = "nama_10r_2gdp"
+filters = { freq = "A", unit = "PPS_HAB_EU27_2020" }
+
+[[core]]
+indicator = "gdp_eur_per_head"
+label = "GDP per head, euro (current prices)"
+dataset = "nama_10r_2gdp"
+filters = { freq = "A", unit = "EUR_HAB" }
+
+[[core]]
+indicator = "real_gdp_growth_pct"
+label = "Real GDP growth, % change on previous year"
+dataset = "nama_10r_2gvagr"
+filters = { freq = "A", na_item = "B1GQ", unit = "PCH_PRE" }
+
+[[core]]
+indicator = "real_gdp_index_2020"
+label = "Real GDP volume index, 2020 = 100"
+dataset = "nama_10r_2gvagr"
+filters = { freq = "A", na_item = "B1GQ", unit = "I20" }
+
+[[core]]
+indicator = "population_thousand"
+label = "Average population used for GDP per head, thousand persons"
+dataset = "nama_10r_3popgdp"
+filters = { freq = "A", unit = "THS" }
+
+[[core]]
+indicator = "employment_rate_20_64"
+label = "Employment rate, age 20-64, % (LFS)"
+dataset = "lfst_r_lfe2emprt"
+filters = { freq = "A", unit = "PC", sex = "T", age = "Y20-64" }
+
+[[core]]
+indicator = "youth_unemployment_15_29"
+label = "Youth unemployment rate, age 15-29, % of labour force aged 15-29 (LFS)"
+dataset = "yth_empl_110"
+# Decision D7 (confirmed 2026-10-27): 15-29 chosen over 15-24 for coverage (5,240 vs 4,834 values in 2000-2024)
+filters = { freq = "A", unit = "PC", sex = "T", age = "Y15-29" }
+
+# ---------------------------------------------------------------------------
+# Region summary: one row per region with the inputs for the convergence tests.
+# Decisions confirmed 2026-10-27 (see docs/decision_log.md D2, D3, D8, D9).
+# ---------------------------------------------------------------------------
+[summary]
+base_year = 2000
+alt_base_year = 2003
+end_year = 2024
+sigma_full_from = 2012
+sector_year = 2000

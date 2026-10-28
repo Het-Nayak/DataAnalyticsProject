@@ -1,0 +1,156 @@
+{
+  "n_rows": 1485959,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "unit",
+    "wstatus",
+    "nace_r2",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "unit",
+    "wstatus",
+    "nace_r2",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "unit",
+    "wstatus",
+    "nace_r2",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 1,
+      "values": [
+        "THS"
+      ],
+      "truncated": false
+    },
+    "wstatus": {
+      "n_distinct": 3,
+      "values": [
+        "EMP",
+        "SAL",
+        "SELF"
+      ],
+      "truncated": false
+    },
+    "nace_r2": {
+      "n_distinct": 15,
+      "values": [
+        "TOTAL",
+        "O-U",
+        "F",
+        "G-J",
+        "A",
+        "B-E",
+        "K-N",
+        "C",
+        "O-Q",
+        "G-I",
+        "R-U",
+        "M_N",
+        "J",
+        "L",
+        "K"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 1630,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "2000",
+    "max": "2024",
+    "n_distinct": 25
+  },
+  "values": {
+    "n_with_value": 1485615,
+    "n_empty": 344,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 10
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "31/07/26 23:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "<none>": 1405880,
+      "p": 58565,
+      "b": 20730,
+      "e": 720,
+      "d": 64
+    },
+    "letters": {
+      "b": 20730,
+      "d": 64,
+      "e": 720,
+      "p": 58565
+    }
+  },
+  "geo": {
+    "n_distinct": 1630,
+    "codes_by_level": {
+      "nuts3": 1165,
+      "nuts2": 244,
+      "nuts1": 92,
+      "outside_scope": 68,
+      "country": 27,
+      "nuts1_extra_regio": 11,
+      "nuts2_extra_regio": 11,
+      "nuts3_extra_regio": 11,
+      "aggregate_or_other": 1
+    }
+  },
+  "labels": {
+    "unit": {
+      "THS": "Thousand"
+    },
+    "wstatus": {
+      "EMP": "Employed persons",
+      "SAL": "Employees",
+      "SELF": "Self-employed persons"
+    },
+    "nace_r2": {
+      "TOTAL": "Total - all NACE activities",
+      "O-U": "Public administration and defence; compulsory social security; education; human health and social work activities; arts, entertainment and recreation, repair of household goods and other services",
+      "F": "Construction",
+      "G-J": "Wholesale and retail trade; transport; accommodation and food service activities; information and communication",
+      "A": "Agriculture, forestry and fishing",
+      "B-E": "Industry (except construction)",
+      "K-N": "Financial and insurance activities; real estate activities; professional, scientific and technical activities; administrative and support service activities",
+      "C": "Manufacturing",
+      "O-Q": "Public administration, defence, education, human health and social work activities",
+      "G-I": "Wholesale and retail trade, transport, accommodation and food service activities",
+      "R-U": "Arts, entertainment and recreation; other service activities; activities of household and extra-territorial organizations and bodies",
+      "M_N": "Professional, scientific and technical activities; administrative and support service activities",
+      "J": "Information and communication",
+      "L": "Real estate activities",
+      "K": "Financial and insurance activities"
+    }
+  }
+}

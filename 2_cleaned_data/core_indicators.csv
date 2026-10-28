@@ -1,0 +1,9 @@
+indicator,label,dataset,filters,years,n_values,n_regions_with_any_value,old_nuts_codes_left_out
+gdp_pps_per_head,"GDP per head, PPS (EU27 from 2020)",nama_10r_2gdp,freq=A; unit=PPS_EU27_2020_HAB,2000-2024,5973,244,
+gdp_pps_index_eu100,"GDP per head in PPS, % of EU27 average",nama_10r_2gdp,freq=A; unit=PPS_HAB_EU27_2020,2000-2024,5973,244,
+gdp_eur_per_head,"GDP per head, euro (current prices)",nama_10r_2gdp,freq=A; unit=EUR_HAB,2000-2024,5973,244,
+real_gdp_growth_pct,"Real GDP growth, % change on previous year",nama_10r_2gvagr,freq=A; na_item=B1GQ; unit=PCH_PRE,2000-2024,5865,244,
+real_gdp_index_2020,"Real GDP volume index, 2020 = 100",nama_10r_2gvagr,freq=A; na_item=B1GQ; unit=I20,2000-2024,6100,244,
+population_thousand,"Average population used for GDP per head, thousand persons",nama_10r_3popgdp,freq=A; unit=THS,2000-2024,6006,244,
+employment_rate_20_64,"Employment rate, age 20-64, % (LFS)",lfst_r_lfe2emprt,freq=A; unit=PC; sex=T; age=Y20-64,2000-2024,5667,244,HR04 HU10 IE01 IE02 LT00 NL31 NL33 PT16 PT17 PT18 SI01 SI02
+youth_unemployment_15_29,"Youth unemployment rate, age 15-29, % of labour force aged 15-29 (LFS)",yth_empl_110,freq=A; unit=PC; sex=T; age=Y15-29,2000-2024,5240,243,HR04 HU10 IE01 IE02 LT00 NL31 NL33 PT16 PT17 PT18 SI01 SI02

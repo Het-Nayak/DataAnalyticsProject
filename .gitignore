@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# Pipeline working folders (rebuilt on demand, not part of the repository)
+_intermediate/
+_logs/
+_external/
+1_raw_data/.*.incomplete/
+1_raw_data/LATEST
+
+# OS / editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

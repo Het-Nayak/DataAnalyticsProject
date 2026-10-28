@@ -1,0 +1,148 @@
+{
+  "n_rows": 436176,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "unit",
+    "sex",
+    "age",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "unit",
+    "sex",
+    "age",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "unit",
+    "sex",
+    "age",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 1,
+      "values": [
+        "PC"
+      ],
+      "truncated": false
+    },
+    "sex": {
+      "n_distinct": 3,
+      "values": [
+        "F",
+        "M",
+        "T"
+      ],
+      "truncated": false
+    },
+    "age": {
+      "n_distinct": 12,
+      "values": [
+        "Y15-24",
+        "Y15-64",
+        "Y15-74",
+        "Y20-64",
+        "Y25-34",
+        "Y25-64",
+        "Y35-44",
+        "Y45-54",
+        "Y55-64",
+        "Y_GE15",
+        "Y_GE25",
+        "Y_GE65"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 512,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "1999",
+    "max": "2025",
+    "n_distinct": 27
+  },
+  "values": {
+    "n_with_value": 427359,
+    "n_empty": 8817,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 0
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "10/09/26 23:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "<none>": 332766,
+      "b": 72665,
+      "u": 14707,
+      "d": 7805,
+      "bu": 3896,
+      "bd": 3645,
+      "du": 438,
+      "bdu": 254
+    },
+    "letters": {
+      "b": 80460,
+      "d": 12142,
+      "u": 19295
+    }
+  },
+  "geo": {
+    "n_distinct": 512,
+    "codes_by_level": {
+      "nuts2": 256,
+      "outside_scope": 136,
+      "nuts1": 92,
+      "country": 27,
+      "aggregate_or_other": 1
+    }
+  },
+  "labels": {
+    "unit": {
+      "PC": "Percentage"
+    },
+    "sex": {
+      "F": "Females",
+      "M": "Males",
+      "T": "Total"
+    },
+    "age": {
+      "Y15-24": "From 15 to 24 years",
+      "Y15-64": "From 15 to 64 years",
+      "Y15-74": "From 15 to 74 years",
+      "Y20-64": "From 20 to 64 years",
+      "Y25-34": "From 25 to 34 years",
+      "Y25-64": "From 25 to 64 years",
+      "Y35-44": "From 35 to 44 years",
+      "Y45-54": "From 45 to 54 years",
+      "Y55-64": "From 55 to 64 years",
+      "Y_GE15": "15 years or over",
+      "Y_GE25": "25 years or over",
+      "Y_GE65": "65 years or over"
+    }
+  }
+}

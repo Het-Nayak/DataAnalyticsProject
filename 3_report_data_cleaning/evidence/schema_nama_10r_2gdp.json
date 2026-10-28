@@ -1,0 +1,106 @@
+{
+  "n_rows": 75931,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "unit",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "unit",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "unit",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 7,
+      "values": [
+        "MIO_EUR",
+        "MIO_NAC",
+        "MIO_PPS_EU27_2020",
+        "EUR_HAB",
+        "EUR_HAB_EU27_2020",
+        "PPS_EU27_2020_HAB",
+        "PPS_HAB_EU27_2020"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 471,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "2000",
+    "max": "2024",
+    "n_distinct": 25
+  },
+  "values": {
+    "n_with_value": 75931,
+    "n_empty": 0,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 0
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "10/02/26 11:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "<none>": 70356,
+      "p": 4567,
+      "b": 655,
+      "e": 353
+    },
+    "letters": {
+      "b": 655,
+      "e": 353,
+      "p": 4567
+    }
+  },
+  "geo": {
+    "n_distinct": 471,
+    "codes_by_level": {
+      "nuts2": 244,
+      "nuts1": 92,
+      "outside_scope": 79,
+      "country": 27,
+      "nuts1_extra_regio": 14,
+      "nuts2_extra_regio": 14,
+      "aggregate_or_other": 1
+    }
+  },
+  "labels": {
+    "unit": {
+      "MIO_EUR": "Million euro",
+      "MIO_NAC": "Million units of national currency",
+      "MIO_PPS_EU27_2020": "Million purchasing power standards (PPS, EU27 from 2020)",
+      "EUR_HAB": "Euro per inhabitant",
+      "EUR_HAB_EU27_2020": "Euro per inhabitant in percentage of the EU27 (from 2020) average",
+      "PPS_EU27_2020_HAB": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant",
+      "PPS_HAB_EU27_2020": "Purchasing power standard (PPS, EU27 from 2020), per inhabitant in percentage of the EU27 (from 2020) average"
+    }
+  }
+}

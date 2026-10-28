@@ -1,0 +1,9 @@
+dataset,rows_raw,rows_eu27_nuts2,rows_with_value,rows_empty_value,rows_unparseable_value,n_regions,years,columns_dropped_as_constant_or_empty
+demo_r_d2jan,47422,24219,24219,0,0,259,1990-2025,value_raw conf_status freq
+lfst_r_lfe2emprt,436176,226404,219939,6465,0,256,1999-2025,value_raw conf_status freq
+lfst_r_lfu3rt,1665850,852868,439525,413343,0,256,1999-2025,value_raw conf_status freq
+nama_10r_2gdp,75931,42093,42093,0,0,244,2000-2024,value_raw conf_status freq
+nama_10r_2gvagr,39980,23962,23962,0,0,244,2000-2024,value_raw conf_status freq
+nama_10r_3empers,1485959,267617,267617,0,0,244,2000-2024,value_raw conf_status freq
+nama_10r_3popgdp,42409,6006,6006,0,0,244,2000-2024,value_raw conf_status freq
+yth_empl_110,218088,113202,74176,39026,0,256,1999-2025,value_raw conf_status freq

@@ -1,0 +1,155 @@
+{
+  "snapshot_id": "20261022T122700Z",
+  "source": "Eurostat dissemination API, SDMX 2.1",
+  "base_url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1",
+  "retrieval_method": "direct download links opened in the user's Chrome; files copied unchanged (the AI workspace could not reach Eurostat)",
+  "assembled_at_utc": "2026-10-22T12:31:45+00:00",
+  "datasets": [
+    {
+      "code": "demo_r_d2jan",
+      "title": "Population on 1 January by age, sex and NUTS 2 region",
+      "server_side_key": "A...TOTAL.",
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_demo_r_d2jan_filtered_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/DEMO_R_D2JAN/A...TOTAL.?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:12+00:00",
+          "bytes_received": 340067,
+          "sha256_received": "9a1cb14d1a79aa8053966f0e2e995f585165574545bb175361f90148e1212066",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "lfst_r_lfe2emprt",
+      "title": "Employment rates by sex, age and NUTS 2 region (%)",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_lfst_r_lfe2emprt_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/LFST_R_LFE2EMPRT?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:09+00:00",
+          "bytes_received": 2163605,
+          "sha256_received": "d5f6e01bf66bdf9a1c64aac32b24fea0cc80af3602621f0991f0347af9f6fb39",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "lfst_r_lfu3rt",
+      "title": "Unemployment rates by sex, age and NUTS 2 region (%)",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_lfst_r_lfu3rt_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/LFST_R_LFU3RT?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:08+00:00",
+          "bytes_received": 7085433,
+          "sha256_received": "d0da8c6d5aa9e7fb001403c7178fba47d07775cdb8d0c0b7a9c4d6441ade76d6",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "nama_10r_2gdp",
+      "title": "Gross domestic product (GDP) at current market prices by NUTS 2 region",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_nama_10r_2gdp_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/NAMA_10R_2GDP?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:00+00:00",
+          "bytes_received": 452015,
+          "sha256_received": "2eafedc24ba47575f1516a9b1e99f84ca34f3c4f95415f46a2afff14fed28710",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "nama_10r_2gvagr",
+      "title": "Real growth of regional GDP / GVA by NUTS 2 region (volume)",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_nama_10r_2gvagr_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/NAMA_10R_2GVAGR?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:03+00:00",
+          "bytes_received": 184969,
+          "sha256_received": "a8a3acf7d26ad0ddab03e4ae71df7c904eae53bebec1169b4d1ed86c99b747c5",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "nama_10r_3empers",
+      "title": "Employment (thousand persons) by NUTS 3 region (includes NUTS2 aggregates, by NACE)",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_nama_10r_3empers_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/NAMA_10R_3EMPERS?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:12+00:00",
+          "bytes_received": 7622769,
+          "sha256_received": "3977f9380271ba1f72006580ec6138dbc04d342464993d2280182a1241fe0868",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "nama_10r_3popgdp",
+      "title": "Average annual population used for regional GDP (NUTS 3, includes NUTS2)",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_nama_10r_3popgdp_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/NAMA_10R_3POPGDP?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:11+00:00",
+          "bytes_received": 267781,
+          "sha256_received": "1489817f1639b91be85390af92e4df9fc5039da7c2352976d88feac2b4614a4c",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    },
+    {
+      "code": "yth_empl_110",
+      "title": "Youth unemployment rate by sex, age and NUTS 2 region",
+      "server_side_key": null,
+      "ok": true,
+      "files": [
+        {
+          "file": "data.csv.gz",
+          "original_filename": "estat_yth_empl_110_en.csv.gz",
+          "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/YTH_EMPL_110?format=SDMX-CSV&compressed=true",
+          "downloaded_at_utc": "2026-10-22T12:27:08+00:00",
+          "bytes_received": 1025375,
+          "sha256_received": "ba11a971bb0cf8afeaba6bc9ae1d506cd7bb8864065106ffbc69fe7cd86d4909",
+          "stored_gzipped": true,
+          "note": "gzip produced by Eurostat (compressed=true); sha256 of the gzip bytes"
+        }
+      ]
+    }
+  ],
+  "n_ok": 8,
+  "n_failed": 0
+}

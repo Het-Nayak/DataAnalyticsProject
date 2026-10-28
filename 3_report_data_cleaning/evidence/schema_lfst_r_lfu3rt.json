@@ -1,0 +1,167 @@
+{
+  "n_rows": 1665850,
+  "columns": [
+    "DATAFLOW",
+    "LAST UPDATE",
+    "freq",
+    "isced11",
+    "sex",
+    "age",
+    "unit",
+    "geo",
+    "TIME_PERIOD",
+    "OBS_VALUE",
+    "OBS_FLAG",
+    "CONF_STATUS"
+  ],
+  "dimensions": [
+    "freq",
+    "isced11",
+    "sex",
+    "age",
+    "unit",
+    "geo"
+  ],
+  "observation_key": [
+    "freq",
+    "isced11",
+    "sex",
+    "age",
+    "unit",
+    "geo",
+    "TIME_PERIOD"
+  ],
+  "dimension_info": {
+    "freq": {
+      "n_distinct": 1,
+      "values": [
+        "A"
+      ],
+      "truncated": false
+    },
+    "isced11": {
+      "n_distinct": 6,
+      "values": [
+        "TOTAL",
+        "ED0-2",
+        "ED3_4",
+        "ED5-8",
+        "NRP",
+        "UNK"
+      ],
+      "truncated": false
+    },
+    "sex": {
+      "n_distinct": 3,
+      "values": [
+        "T",
+        "M",
+        "F"
+      ],
+      "truncated": false
+    },
+    "age": {
+      "n_distinct": 10,
+      "values": [
+        "Y_GE15",
+        "Y_GE25",
+        "Y15-74",
+        "Y15-29",
+        "Y15-24",
+        "Y20-64",
+        "Y45-54",
+        "Y25-34",
+        "Y35-44",
+        "Y55-64"
+      ],
+      "truncated": false
+    },
+    "unit": {
+      "n_distinct": 1,
+      "values": [
+        "PC"
+      ],
+      "truncated": false
+    },
+    "geo": {
+      "n_distinct": 512,
+      "values": null,
+      "truncated": null
+    }
+  },
+  "time_periods": {
+    "min": "1999",
+    "max": "2025",
+    "n_distinct": 27
+  },
+  "values": {
+    "n_with_value": 963523,
+    "n_empty": 702327,
+    "n_unparseable": 0,
+    "unparseable_examples": [],
+    "n_negative": 0
+  },
+  "duplicate_keys": {
+    "n_rows_in_duplicate_keys": 0
+  },
+  "last_update_values": [
+    "10/09/26 23:00:00"
+  ],
+  "flags": {
+    "raw_flag_strings": {
+      "u": 703496,
+      "<none>": 559717,
+      "bu": 227046,
+      "b": 144289,
+      "d": 16269,
+      "bd": 7139,
+      "du": 5417,
+      "bdu": 2477
+    },
+    "letters": {
+      "b": 380951,
+      "d": 31302,
+      "u": 938436
+    }
+  },
+  "geo": {
+    "n_distinct": 512,
+    "codes_by_level": {
+      "nuts2": 256,
+      "outside_scope": 136,
+      "nuts1": 92,
+      "country": 27,
+      "aggregate_or_other": 1
+    }
+  },
+  "labels": {
+    "isced11": {
+      "TOTAL": "All ISCED 2011 levels",
+      "ED0-2": "Less than primary, primary and lower secondary education (levels 0-2)",
+      "ED3_4": "Upper secondary and post-secondary non-tertiary education (levels 3 and 4)",
+      "ED5-8": "Tertiary education (levels 5-8)",
+      "NRP": "No response",
+      "UNK": "Unknown"
+    },
+    "sex": {
+      "T": "Total",
+      "M": "Males",
+      "F": "Females"
+    },
+    "age": {
+      "Y_GE15": "15 years or over",
+      "Y_GE25": "25 years or over",
+      "Y15-74": "From 15 to 74 years",
+      "Y15-29": "From 15 to 29 years",
+      "Y15-24": "From 15 to 24 years",
+      "Y20-64": "From 20 to 64 years",
+      "Y45-54": "From 45 to 54 years",
+      "Y25-34": "From 25 to 34 years",
+      "Y35-44": "From 35 to 44 years",
+      "Y55-64": "From 55 to 64 years"
+    },
+    "unit": {
+      "PC": "Percentage"
+    }
+  }
+}

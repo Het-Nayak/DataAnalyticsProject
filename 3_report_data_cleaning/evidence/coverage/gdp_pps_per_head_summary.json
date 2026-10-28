@@ -1,0 +1,160 @@
+{
+  "name": "gdp_pps_per_head",
+  "filters": {
+    "freq": "A",
+    "unit": "PPS_EU27_2020_HAB"
+  },
+  "n_nuts2_codes": 244,
+  "years": [
+    "2000",
+    "2024"
+  ],
+  "regions_with_value_by_year": {
+    "2000": 232,
+    "2001": 232,
+    "2002": 224,
+    "2003": 235,
+    "2004": 235,
+    "2005": 235,
+    "2006": 235,
+    "2007": 235,
+    "2008": 235,
+    "2009": 235,
+    "2010": 235,
+    "2011": 235,
+    "2012": 243,
+    "2013": 243,
+    "2014": 244,
+    "2015": 244,
+    "2016": 244,
+    "2017": 244,
+    "2018": 244,
+    "2019": 244,
+    "2020": 244,
+    "2021": 244,
+    "2022": 244,
+    "2023": 244,
+    "2024": 244
+  },
+  "n_codes_with_value_every_year": 224,
+  "codes_with_partial_years": {
+    "BE10": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE21": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE22": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE23": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE24": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE25": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE31": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE32": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE33": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE34": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "BE35": {
+      "first": "2003",
+      "last": "2024",
+      "n_years": 22
+    },
+    "FRY5": {
+      "first": "2014",
+      "last": "2024",
+      "n_years": 11
+    },
+    "RO11": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO12": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO21": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO22": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO31": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO32": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO41": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    },
+    "RO42": {
+      "first": "2000",
+      "last": "2024",
+      "n_years": 15
+    }
+  },
+  "codes_never_with_value": [],
+  "n_unparseable_values": 0,
+  "flag_letters_on_values": {
+    "b": 100,
+    "e": 33,
+    "p": 485
+  },
+  "geo_exclusions": {
+    "n_geo_codes_excluded": 185,
+    "excluded_by_level": {
+      "nuts1": 92,
+      "outside_scope": 65,
+      "country": 27,
+      "aggregate_or_other": 1
+    },
+    "extra_regio_codes_excluded": [],
+    "not_regionalised_codes_excluded": []
+  }
+}

@@ -1,0 +1,713 @@
+{
+  "name": "population_1jan_total",
+  "filters": {
+    "freq": "A",
+    "unit": "NR",
+    "sex": "T",
+    "age": "TOTAL"
+  },
+  "n_nuts2_codes": 259,
+  "years": [
+    "1990",
+    "2025"
+  ],
+  "regions_with_value_by_year": {
+    "1990": 169,
+    "1991": 192,
+    "1992": 203,
+    "1993": 203,
+    "1994": 203,
+    "1995": 204,
+    "1996": 208,
+    "1997": 208,
+    "1998": 208,
+    "1999": 211,
+    "2000": 211,
+    "2001": 219,
+    "2002": 219,
+    "2003": 219,
+    "2004": 219,
+    "2005": 219,
+    "2006": 219,
+    "2007": 224,
+    "2008": 226,
+    "2009": 226,
+    "2010": 226,
+    "2011": 228,
+    "2012": 231,
+    "2013": 197,
+    "2014": 250,
+    "2015": 250,
+    "2016": 250,
+    "2017": 249,
+    "2018": 249,
+    "2019": 249,
+    "2020": 249,
+    "2021": 249,
+    "2022": 249,
+    "2023": 249,
+    "2024": 244,
+    "2025": 244
+  },
+  "n_codes_with_value_every_year": 132,
+  "codes_with_partial_years": {
+    "CZ01": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ02": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ03": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ04": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ05": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ06": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ07": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "CZ08": {
+      "first": "1992",
+      "last": "2025",
+      "n_years": 34
+    },
+    "DE11": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE12": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE13": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE14": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE21": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE22": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE23": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE24": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE25": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE26": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE27": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE30": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE40": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE50": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE60": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE71": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE72": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE73": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE80": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE91": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE92": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE93": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DE94": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEA1": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEA2": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEA3": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEA4": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEA5": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEB1": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEB2": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEB3": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEC0": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DED2": {
+      "first": "1995",
+      "last": "2025",
+      "n_years": 30
+    },
+    "DED4": {
+      "first": "2011",
+      "last": "2025",
+      "n_years": 14
+    },
+    "DED5": {
+      "first": "2011",
+      "last": "2025",
+      "n_years": 14
+    },
+    "DEE0": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEF0": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DEG0": {
+      "first": "1990",
+      "last": "2025",
+      "n_years": 35
+    },
+    "DK01": {
+      "first": "2007",
+      "last": "2025",
+      "n_years": 19
+    },
+    "DK02": {
+      "first": "2007",
+      "last": "2025",
+      "n_years": 19
+    },
+    "DK03": {
+      "first": "2007",
+      "last": "2025",
+      "n_years": 19
+    },
+    "DK04": {
+      "first": "2007",
+      "last": "2025",
+      "n_years": 19
+    },
+    "DK05": {
+      "first": "2007",
+      "last": "2025",
+      "n_years": 19
+    },
+    "EL11": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL12": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL13": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL14": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL21": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL22": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL23": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL24": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL25": {
+      "first": "2011",
+      "last": "2011",
+      "n_years": 1
+    },
+    "EL51": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL52": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL53": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL54": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL61": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL62": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL63": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL64": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "EL65": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 34
+    },
+    "FRY1": {
+      "first": "2013",
+      "last": "2025",
+      "n_years": 13
+    },
+    "FRY2": {
+      "first": "1999",
+      "last": "2025",
+      "n_years": 27
+    },
+    "FRY3": {
+      "first": "1999",
+      "last": "2025",
+      "n_years": 27
+    },
+    "FRY4": {
+      "first": "1999",
+      "last": "2025",
+      "n_years": 27
+    },
+    "FRY5": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "HR02": {
+      "first": "2013",
+      "last": "2025",
+      "n_years": 13
+    },
+    "HR03": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "HR04": {
+      "first": "2001",
+      "last": "2016",
+      "n_years": 16
+    },
+    "HR05": {
+      "first": "2013",
+      "last": "2025",
+      "n_years": 13
+    },
+    "HR06": {
+      "first": "2013",
+      "last": "2025",
+      "n_years": 13
+    },
+    "HU11": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "HU12": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "IE04": {
+      "first": "2012",
+      "last": "2025",
+      "n_years": 14
+    },
+    "IE05": {
+      "first": "2012",
+      "last": "2025",
+      "n_years": 14
+    },
+    "IE06": {
+      "first": "2012",
+      "last": "2025",
+      "n_years": 14
+    },
+    "ITH5": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "ITI3": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "LT01": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "LT02": {
+      "first": "2001",
+      "last": "2025",
+      "n_years": 25
+    },
+    "NL31": {
+      "first": "1990",
+      "last": "2023",
+      "n_years": 34
+    },
+    "NL33": {
+      "first": "1990",
+      "last": "2023",
+      "n_years": 34
+    },
+    "NL35": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "NL36": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL21": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL22": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL41": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL42": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL43": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL51": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL52": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL61": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL62": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL63": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PL71": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL72": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL81": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL82": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL84": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL91": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PL92": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PT11": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PT15": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PT16": {
+      "first": "1992",
+      "last": "2023",
+      "n_years": 32
+    },
+    "PT17": {
+      "first": "1992",
+      "last": "2023",
+      "n_years": 32
+    },
+    "PT18": {
+      "first": "1992",
+      "last": "2023",
+      "n_years": 32
+    },
+    "PT19": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PT1A": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PT1B": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PT1C": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PT1D": {
+      "first": "2014",
+      "last": "2025",
+      "n_years": 12
+    },
+    "PT20": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "PT30": {
+      "first": "1991",
+      "last": "2025",
+      "n_years": 35
+    },
+    "SI03": {
+      "first": "2008",
+      "last": "2025",
+      "n_years": 18
+    },
+    "SI04": {
+      "first": "2008",
+      "last": "2025",
+      "n_years": 18
+    },
+    "SK01": {
+      "first": "1996",
+      "last": "2025",
+      "n_years": 30
+    },
+    "SK02": {
+      "first": "1996",
+      "last": "2025",
+      "n_years": 30
+    },
+    "SK03": {
+      "first": "1996",
+      "last": "2025",
+      "n_years": 30
+    },
+    "SK04": {
+      "first": "1996",
+      "last": "2025",
+      "n_years": 30
+    }
+  },
+  "codes_never_with_value": [],
+  "n_unparseable_values": 0,
+  "flag_letters_on_values": {
+    "b": 161,
+    "e": 82,
+    "p": 115
+  },
+  "geo_exclusions": {
+    "n_geo_codes_excluded": 273,
+    "excluded_by_level": {
+      "outside_scope": 145,
+      "nuts1": 94,
+      "country": 27,
+      "aggregate_or_other": 3,
+      "nuts1_not_regionalised": 2,
+      "nuts2_not_regionalised": 2
+    },
+    "extra_regio_codes_excluded": [],
+    "not_regionalised_codes_excluded": [
+      "FRXX",
+      "HUXX"
+    ]
+  }
+}
