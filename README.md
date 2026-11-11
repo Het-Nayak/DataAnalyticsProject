@@ -26,6 +26,39 @@ and `2_cleaned_data/region_summary.csv`.
 * Gaps in GDP per head (Belgium 2000-2002, Romania 2002-2011, Mayotte 2000-2013) are handled with flag columns
   that say which regions to use in each test.
 
+## Run the convergence analysis notebook
+
+The analysis is in `6_statistical_modelling/convergence_analysis.ipynb`. Its direct
+analysis dependencies and notebook kernel are pinned in `requirements.txt` to versions
+verified in the existing Python 3.11.9 environment. Use Python 3.11.9 to reproduce that
+environment; requests and pytest retain their existing compatibility ranges. This is
+not a complete lock of transitive dependencies.
+
+From the project root, prepare an environment if one is not already available:
+
+```bash
+python -m venv .venv
+# Windows PowerShell:
+.\.venv\Scripts\Activate.ps1
+# macOS/Linux instead: source .venv/bin/activate
+python -m pip install -r requirements.txt
+```
+
+Open the project folder in VS Code with its Python and Jupyter extensions, then open
+`6_statistical_modelling/convergence_analysis.ipynb`. In the notebook kernel selector,
+choose **Python Environments** and the project's `.venv` interpreter. The pinned
+`ipykernel` package provides the Python kernel; these requirements do not install a
+JupyterLab or Notebook browser frontend. No separate kernel registration is needed
+when selecting the interpreter directly.
+
+Launch with the working directory at the project root or
+`6_statistical_modelling/`, and keep `2_cleaned_data/core_panel_wide.csv`,
+`2_cleaned_data/region_summary.csv` and `2_cleaned_data/core_panel_long.csv` in their
+existing locations. Data preparation does not need to be rerun for this notebook.
+For a reproducibility check, restart the kernel and run all cells from top to bottom.
+Import availability has been checked; a complete clean-kernel notebook run has not
+been verified as part of the dependency update.
+
 ## Rebuild the cleaned data
 
 Quickest way: run the notebook `5_code_data_cleaning/data_cleaning.ipynb`, or

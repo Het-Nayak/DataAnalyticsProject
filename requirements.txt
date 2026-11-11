@@ -1,3 +1,14 @@
-pandas>=2.2,<4
+# Analysis versions verified together on Python 3.11.9.
+numpy==2.4.6
+pandas==3.1.0
+matplotlib==3.11.2
+statsmodels==0.15.0
+scikit-learn==1.9.1
+scipy==1.17.1
+
+# Notebook kernel for an external frontend such as VS Code.
+ipykernel==7.4.0
+
+# Existing acquisition and testing requirements.
 requests>=2.31,<3
 pytest>=8,<10
