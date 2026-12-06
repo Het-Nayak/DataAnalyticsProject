@@ -1,0 +1,9 @@
+,simple beta: coefficient,simple: p-value,conditional beta: coefficient,conditional: p-value
+Intercept,17.668,0.0,19.97,0.0
+employment_rate_2000,,,0.037,0.001
+log_income_2000,-1.703,0.0,-2.142,0.0
+share_agriculture_2000_pct,,,-0.022,0.376
+share_construction_2000_pct,,,-0.089,0.017
+share_industry_2000_pct,,,0.018,0.193
+R-squared,0.44,,0.597,
+regions,178.0,,178.0,

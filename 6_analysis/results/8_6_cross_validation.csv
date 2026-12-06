@@ -1,0 +1,4 @@
+model,MAE,RMSE,in-sample R2,"MAE improvement vs baseline, %"
+Baseline (average growth),0.853,1.165,0.0,0.0
+Beta model (starting income),0.709,0.928,0.44,16.805
+Beta + structure,0.704,0.916,0.597,17.432

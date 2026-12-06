@@ -1,0 +1,5 @@
+Where the measures disagree,What the measures say,What explains it (model)
+Over time: the 2008-2013 crisis (and 2020),"Headline sigma falls slightly; coefficient of variation, Theil and euro rise; beta not significant",Asymmetric shocks cancelled 67% of the catch-up and catch-up itself slowed (sigma-beta decomposition)
+Across spread measures: log vs level-based,"All fall, but by 10% (coefficient of variation) to 38% (euro)","Bottom converged (P50/P10 -33%), very top pulled away (P99/P50 +24%); level measures weight the top, euro adds price-level catch-up"
+Across levels: EU-wide vs within countries,Strong catch-up between countries; none within countries,"Capital regions grow faster than the rest of their country, offsetting the catch-up of other regions"
+Beta vs sigma through overtaking (tested),No major disagreement,"Little leapfrogging: rank correlation 0.87, 15% of pairs swapped; regions moved closer rather than past each other"

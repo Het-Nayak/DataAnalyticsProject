@@ -1,0 +1,225 @@
+geo,cluster_name,geo_label,country
+AT11,"Rich core, slowly losing ground",Burgenland,AT
+AT12,"Rich core, slowly losing ground",Niederösterreich,AT
+AT13,"Rich core, slowly losing ground",Wien,AT
+AT21,"Rich core, slowly losing ground",Kärnten,AT
+AT22,"Rich core, slowly losing ground",Steiermark,AT
+AT31,"Rich core, slowly losing ground",Oberösterreich,AT
+AT32,"Rich core, slowly losing ground",Salzburg,AT
+AT33,"Rich core, slowly losing ground",Tirol,AT
+AT34,"Rich core, slowly losing ground",Vorarlberg,AT
+BG31,Catching up (mostly east),Severozapaden,BG
+BG32,Catching up (mostly east),Severen tsentralen,BG
+BG33,Catching up (mostly east),Severoiztochen,BG
+BG34,Catching up (mostly east),Yugoiztochen,BG
+BG41,Catching up (mostly east),Yugozapaden,BG
+BG42,Catching up (mostly east),Yuzhen tsentralen,BG
+CY00,"Boom, crisis, partial recovery (mostly south)",Kýpros,CY
+CZ01,"Boom, crisis, partial recovery (mostly south)",Praha,CZ
+CZ02,"Boom, crisis, partial recovery (mostly south)",Střední Čechy,CZ
+CZ03,"Rich core, slowly losing ground",Jihozápad,CZ
+CZ04,"Boom, crisis, partial recovery (mostly south)",Severozápad,CZ
+CZ05,"Boom, crisis, partial recovery (mostly south)",Severovýchod,CZ
+CZ06,Catching up (mostly east),Jihovýchod,CZ
+CZ07,Catching up (mostly east),Střední Morava,CZ
+CZ08,Catching up (mostly east),Moravskoslezsko,CZ
+DE11,"Rich core, slowly losing ground",Stuttgart,DE
+DE12,"Rich core, slowly losing ground",Karlsruhe,DE
+DE13,"Rich core, slowly losing ground",Freiburg,DE
+DE14,"Rich core, slowly losing ground",Tübingen,DE
+DE21,"Rich core, slowly losing ground",Oberbayern,DE
+DE22,"Rich core, slowly losing ground",Niederbayern,DE
+DE23,"Rich core, slowly losing ground",Oberpfalz,DE
+DE24,"Rich core, slowly losing ground",Oberfranken,DE
+DE25,"Rich core, slowly losing ground",Mittelfranken,DE
+DE26,"Rich core, slowly losing ground",Unterfranken,DE
+DE27,"Rich core, slowly losing ground",Schwaben,DE
+DE30,"Rich core, slowly losing ground",Berlin,DE
+DE40,"Rich core, slowly losing ground",Brandenburg,DE
+DE50,"Rich core, slowly losing ground",Bremen,DE
+DE60,"Rich core, slowly losing ground",Hamburg,DE
+DE71,"Rich core, slowly losing ground",Darmstadt,DE
+DE72,"Rich core, slowly losing ground",Gießen,DE
+DE73,"Rich core, slowly losing ground",Kassel,DE
+DE80,"Rich core, slowly losing ground",Mecklenburg-Vorpommern,DE
+DE91,"Rich core, slowly losing ground",Braunschweig,DE
+DE92,"Rich core, slowly losing ground",Hannover,DE
+DE93,"Rich core, slowly losing ground",Lüneburg,DE
+DE94,"Rich core, slowly losing ground",Weser-Ems,DE
+DEA1,"Rich core, slowly losing ground",Düsseldorf,DE
+DEA2,"Rich core, slowly losing ground",Köln,DE
+DEA3,"Rich core, slowly losing ground",Münster,DE
+DEA4,"Rich core, slowly losing ground",Detmold,DE
+DEA5,"Rich core, slowly losing ground",Arnsberg,DE
+DEB1,"Rich core, slowly losing ground",Koblenz,DE
+DEB2,"Rich core, slowly losing ground",Trier,DE
+DEB3,"Rich core, slowly losing ground",Rheinhessen-Pfalz,DE
+DEC0,"Rich core, slowly losing ground",Saarland,DE
+DED2,"Rich core, slowly losing ground",Dresden,DE
+DED4,"Rich core, slowly losing ground",Chemnitz,DE
+DED5,"Rich core, slowly losing ground",Leipzig,DE
+DEE0,"Rich core, slowly losing ground",Sachsen-Anhalt,DE
+DEF0,"Rich core, slowly losing ground",Schleswig-Holstein,DE
+DEG0,"Rich core, slowly losing ground",Thüringen,DE
+DK01,"Rich core, slowly losing ground",Hovedstaden,DK
+DK02,"Rich core, slowly losing ground",Sjælland,DK
+DK03,"Rich core, slowly losing ground",Syddanmark,DK
+DK04,"Rich core, slowly losing ground",Midtjylland,DK
+DK05,"Rich core, slowly losing ground",Nordjylland,DK
+EE00,Catching up (mostly east),Eesti,EE
+EL30,"Boom, crisis, partial recovery (mostly south)",Attiki,EL
+EL41,"Boom, crisis, partial recovery (mostly south)",Voreio Aigaio,EL
+EL42,"Boom, crisis, partial recovery (mostly south)",Notio Aigaio,EL
+EL43,"Boom, crisis, partial recovery (mostly south)",Kriti,EL
+EL51,"Boom, crisis, partial recovery (mostly south)","Anatoliki Makedonia, Thraki",EL
+EL52,"Boom, crisis, partial recovery (mostly south)",Kentriki Makedonia,EL
+EL53,"Rich core, slowly losing ground",Dytiki Makedonia,EL
+EL54,"Boom, crisis, partial recovery (mostly south)",Ipeiros,EL
+EL61,"Boom, crisis, partial recovery (mostly south)",Thessalia,EL
+EL62,"Boom, crisis, partial recovery (mostly south)",Ionia Nisia,EL
+EL63,"Boom, crisis, partial recovery (mostly south)",Dytiki Elláda,EL
+EL64,"Boom, crisis, partial recovery (mostly south)",Sterea Elláda,EL
+EL65,"Boom, crisis, partial recovery (mostly south)",Peloponnisos,EL
+ES11,"Boom, crisis, partial recovery (mostly south)",Galicia,ES
+ES12,"Boom, crisis, partial recovery (mostly south)",Principado de Asturias,ES
+ES13,"Boom, crisis, partial recovery (mostly south)",Cantabria,ES
+ES21,"Boom, crisis, partial recovery (mostly south)",País Vasco,ES
+ES22,"Boom, crisis, partial recovery (mostly south)",Comunidad Foral de Navarra,ES
+ES23,"Boom, crisis, partial recovery (mostly south)",La Rioja,ES
+ES24,"Boom, crisis, partial recovery (mostly south)",Aragón,ES
+ES30,"Boom, crisis, partial recovery (mostly south)",Comunidad de Madrid,ES
+ES41,"Boom, crisis, partial recovery (mostly south)",Castilla y León,ES
+ES42,"Boom, crisis, partial recovery (mostly south)",Castilla-La Mancha,ES
+ES43,"Boom, crisis, partial recovery (mostly south)",Extremadura,ES
+ES51,"Boom, crisis, partial recovery (mostly south)",Cataluña,ES
+ES52,"Boom, crisis, partial recovery (mostly south)",Comunitat Valenciana,ES
+ES53,"Boom, crisis, partial recovery (mostly south)",Illes Balears,ES
+ES61,"Boom, crisis, partial recovery (mostly south)",Andalucía,ES
+ES62,"Boom, crisis, partial recovery (mostly south)",Región de Murcia,ES
+ES63,"Boom, crisis, partial recovery (mostly south)",Ciudad de Ceuta,ES
+ES64,"Boom, crisis, partial recovery (mostly south)",Ciudad de Melilla,ES
+ES70,"Boom, crisis, partial recovery (mostly south)",Canarias,ES
+FI19,"Rich core, slowly losing ground",Länsi-Suomi,FI
+FI1B,"Rich core, slowly losing ground",Helsinki-Uusimaa,FI
+FI1C,"Rich core, slowly losing ground",Etelä-Suomi,FI
+FI1D,"Boom, crisis, partial recovery (mostly south)",Pohjois- ja Itä-Suomi,FI
+FI20,"Rich core, slowly losing ground",Åland,FI
+FR10,"Rich core, slowly losing ground",Ile de France,FR
+FRB0,"Rich core, slowly losing ground",Centre - Val de Loire,FR
+FRC1,"Rich core, slowly losing ground",Bourgogne,FR
+FRC2,"Rich core, slowly losing ground",Franche-Comté,FR
+FRD1,"Rich core, slowly losing ground",Basse-Normandie,FR
+FRD2,"Rich core, slowly losing ground",Haute-Normandie,FR
+FRE1,"Rich core, slowly losing ground",Nord-Pas de Calais,FR
+FRE2,"Rich core, slowly losing ground",Picardie,FR
+FRF1,"Rich core, slowly losing ground",Alsace,FR
+FRF2,"Rich core, slowly losing ground",Champagne-Ardenne,FR
+FRF3,"Rich core, slowly losing ground",Lorraine,FR
+FRG0,"Rich core, slowly losing ground",Pays de la Loire,FR
+FRH0,"Rich core, slowly losing ground",Bretagne,FR
+FRI1,"Rich core, slowly losing ground",Aquitaine,FR
+FRI2,"Rich core, slowly losing ground",Limousin,FR
+FRI3,"Rich core, slowly losing ground",Poitou-Charentes,FR
+FRJ1,"Rich core, slowly losing ground",Languedoc-Roussillon,FR
+FRJ2,"Rich core, slowly losing ground",Midi-Pyrénées,FR
+FRK1,"Rich core, slowly losing ground",Auvergne,FR
+FRK2,"Rich core, slowly losing ground",Rhône-Alpes,FR
+FRL0,"Rich core, slowly losing ground",Provence-Alpes-Côte d’Azur,FR
+FRM0,"Rich core, slowly losing ground",Corse,FR
+FRY1,"Rich core, slowly losing ground",Guadeloupe,FR
+FRY2,"Rich core, slowly losing ground",Martinique,FR
+FRY3,"Rich core, slowly losing ground",Guyane,FR
+FRY4,"Rich core, slowly losing ground",La Réunion,FR
+HR02,Catching up (mostly east),Panonska Hrvatska,HR
+HR03,Catching up (mostly east),Jadranska Hrvatska,HR
+HR05,Catching up (mostly east),Grad Zagreb,HR
+HR06,Catching up (mostly east),Sjeverna Hrvatska,HR
+HU11,Catching up (mostly east),Budapest,HU
+HU12,Catching up (mostly east),Pest,HU
+HU21,Catching up (mostly east),Közép-Dunántúl,HU
+HU22,"Rich core, slowly losing ground",Nyugat-Dunántúl,HU
+HU23,Catching up (mostly east),Dél-Dunántúl,HU
+HU31,Catching up (mostly east),Észak-Magyarország,HU
+HU32,Catching up (mostly east),Észak-Alföld,HU
+HU33,Catching up (mostly east),Dél-Alföld,HU
+IE04,"Boom, crisis, partial recovery (mostly south)",Northern and Western,IE
+IE05,"Boom, crisis, partial recovery (mostly south)",Southern,IE
+IE06,"Boom, crisis, partial recovery (mostly south)",Eastern and Midland,IE
+ITC1,"Rich core, slowly losing ground",Piemonte,IT
+ITC2,"Rich core, slowly losing ground",Valle d’Aosta/Vallée d’Aoste,IT
+ITC3,"Rich core, slowly losing ground",Liguria,IT
+ITC4,"Rich core, slowly losing ground",Lombardia,IT
+ITF1,"Rich core, slowly losing ground",Abruzzo,IT
+ITF2,"Boom, crisis, partial recovery (mostly south)",Molise,IT
+ITF3,"Boom, crisis, partial recovery (mostly south)",Campania,IT
+ITF4,"Rich core, slowly losing ground",Puglia,IT
+ITF5,"Rich core, slowly losing ground",Basilicata,IT
+ITF6,"Rich core, slowly losing ground",Calabria,IT
+ITG1,"Boom, crisis, partial recovery (mostly south)",Sicilia,IT
+ITG2,"Boom, crisis, partial recovery (mostly south)",Sardegna,IT
+ITH1,"Rich core, slowly losing ground",Provincia Autonoma di Bolzano/Bozen,IT
+ITH2,"Rich core, slowly losing ground",Provincia Autonoma di Trento,IT
+ITH3,"Rich core, slowly losing ground",Veneto,IT
+ITH4,"Rich core, slowly losing ground",Friuli-Venezia Giulia,IT
+ITH5,"Rich core, slowly losing ground",Emilia-Romagna,IT
+ITI1,"Rich core, slowly losing ground",Toscana,IT
+ITI2,"Rich core, slowly losing ground",Umbria,IT
+ITI3,"Rich core, slowly losing ground",Marche,IT
+ITI4,"Rich core, slowly losing ground",Lazio,IT
+LT01,Catching up (mostly east),Sostinės regionas,LT
+LT02,Catching up (mostly east),Vidurio ir vakarų Lietuvos regionas,LT
+LU00,"Rich core, slowly losing ground",Luxembourg,LU
+LV00,Catching up (mostly east),Latvija,LV
+MT00,Catching up (mostly east),Malta,MT
+NL11,"Rich core, slowly losing ground",Groningen,NL
+NL12,"Boom, crisis, partial recovery (mostly south)",Friesland (NL),NL
+NL13,"Rich core, slowly losing ground",Drenthe,NL
+NL21,"Boom, crisis, partial recovery (mostly south)",Overijssel,NL
+NL22,"Rich core, slowly losing ground",Gelderland,NL
+NL23,"Boom, crisis, partial recovery (mostly south)",Flevoland,NL
+NL32,"Rich core, slowly losing ground",Noord-Holland,NL
+NL34,"Boom, crisis, partial recovery (mostly south)",Zeeland,NL
+NL35,"Rich core, slowly losing ground",Utrecht,NL
+NL36,"Rich core, slowly losing ground",Zuid-Holland,NL
+NL41,"Rich core, slowly losing ground",Noord-Brabant,NL
+NL42,"Rich core, slowly losing ground",Limburg (NL),NL
+PL21,Catching up (mostly east),Małopolskie,PL
+PL22,Catching up (mostly east),Śląskie,PL
+PL41,Catching up (mostly east),Wielkopolskie,PL
+PL42,Catching up (mostly east),Zachodniopomorskie,PL
+PL43,Catching up (mostly east),Lubuskie,PL
+PL51,Catching up (mostly east),Dolnośląskie,PL
+PL52,Catching up (mostly east),Opolskie,PL
+PL61,Catching up (mostly east),Kujawsko-pomorskie,PL
+PL62,Catching up (mostly east),Warmińsko-mazurskie,PL
+PL63,Catching up (mostly east),Pomorskie,PL
+PL71,Catching up (mostly east),Łódzkie,PL
+PL72,Catching up (mostly east),Świętokrzyskie,PL
+PL81,Catching up (mostly east),Lubelskie,PL
+PL82,Catching up (mostly east),Podkarpackie,PL
+PL84,Catching up (mostly east),Podlaskie,PL
+PL91,Catching up (mostly east),Warszawski stołeczny,PL
+PL92,Catching up (mostly east),Mazowiecki regionalny,PL
+PT11,"Boom, crisis, partial recovery (mostly south)",Norte,PT
+PT15,"Boom, crisis, partial recovery (mostly south)",Algarve,PT
+PT19,"Boom, crisis, partial recovery (mostly south)",Centro (PT),PT
+PT1A,"Boom, crisis, partial recovery (mostly south)",Grande Lisboa,PT
+PT1B,"Boom, crisis, partial recovery (mostly south)",Península de Setúbal,PT
+PT1C,"Boom, crisis, partial recovery (mostly south)",Alentejo,PT
+PT1D,"Boom, crisis, partial recovery (mostly south)",Oeste e Vale do Tejo,PT
+PT20,"Boom, crisis, partial recovery (mostly south)",Região Autónoma dos Açores,PT
+PT30,"Boom, crisis, partial recovery (mostly south)",Região Autónoma da Madeira,PT
+SE11,"Rich core, slowly losing ground",Stockholm,SE
+SE12,"Rich core, slowly losing ground",Östra Mellansverige,SE
+SE21,"Rich core, slowly losing ground",Småland med öarna,SE
+SE22,"Rich core, slowly losing ground",Sydsverige,SE
+SE23,"Rich core, slowly losing ground",Västsverige,SE
+SE31,"Rich core, slowly losing ground",Norra Mellansverige,SE
+SE32,"Rich core, slowly losing ground",Mellersta Norrland,SE
+SE33,"Rich core, slowly losing ground",Övre Norrland,SE
+SI03,"Boom, crisis, partial recovery (mostly south)",Vzhodna Slovenija,SI
+SI04,"Boom, crisis, partial recovery (mostly south)",Zahodna Slovenija,SI
+SK01,"Rich core, slowly losing ground",Bratislavský kraj,SK
+SK02,Catching up (mostly east),Západné Slovensko,SK
+SK03,Catching up (mostly east),Stredné Slovensko,SK
+SK04,Catching up (mostly east),Východné Slovensko,SK

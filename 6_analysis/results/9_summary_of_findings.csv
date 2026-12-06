@@ -1,0 +1,7 @@
+Question,Finding (first pass),Note
+RQ1 Dispersion,Spread fell from 0.46 to 0.34 (about -26%); stalled 2009-2013 and in 2020,Same regions every year; 243-region check agrees
+RQ2 Catch-up,"beta = -1.53 (95% CI -2.01 to -1.04), R2 = 0.35; about 2% of the gap closes per year",All 5 robustness checks negative (-1.5 to -2.0)
+RQ3 Groups,Catch-up driven by regions of countries that joined 2004 or later; spread rose among older members,Groups defined by 2000 values only
+RQ4 Disagreement,Between-country gap fell by about 63%; within-country gap unchanged; beta within countries 0.36 (not significant),"Countries converge, regions inside countries do not"
+RQ5 Exceptions,"Capitals of newer members and Ireland above the line; Greek regions, Ceuta, Melilla, Guyane below",Romania excluded: doubtful growth data
+Models (8),Result not driven by influential regions (beta -1.59 without them); stronger with starting conditions held equal (-2.14); catch-up stopped in 2008-2013; all spread measures fall; 3 stable clusters,Cross-validation: starting income cuts prediction error for unseen countries by 17%

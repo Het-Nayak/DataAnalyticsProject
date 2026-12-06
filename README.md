@@ -1,53 +1,102 @@
-# Are EU Regions Converging? (Project C)
+# Are EU regions converging? (Project C)
 
-Data Analytics module, Constructor University. This repository holds the data for the team project and the
-pipeline that prepared it. Every value comes from Eurostat and can be traced back to the original download.
+Data Analytics module, Constructor University, Team 5: Yashwanth Srinivasa Kumar, Mihle Mabhengu, Kagiso Thatayaone Makgwa, Ofentse Motlhatswi and Het Pankajbhai Nayak. Lecturer: Dr Mariia Snigireva.
 
-## What is in this repository
+This repository holds the data and the code behind our report on income and employment convergence in 244 EU regions from 2000 to 2024. All the code is in one notebook, [`Project_C_Code.ipynb`](Project_C_Code.ipynb). It starts from the raw Eurostat files stored here and produces every table, figure and number in the report. Its last cell compares the 127 numbers quoted in the report with the values the code computes, and the run stops with an error if any of them disagree.
 
-| Folder | What it holds | Start with |
+## What you need
+
+* Python 3.11. We used 3.11.9; newer 3.11 releases should also work.
+* An internet connection to install the Python packages. The Eurostat data is already in the repository, so the code does not download anything.
+* About two minutes. The whole notebook runs in well under a minute on a normal laptop; installing the packages takes longer.
+
+## Run the code from scratch
+
+1. Get the repository, either with `git clone https://github.com/Het-Nayak/DataAnalyticsProject.git` or with the green **Code** button and **Download ZIP** (unzip it afterwards).
+2. Open a terminal in the main folder of the repository, the one that contains `Project_C_Code.ipynb`.
+3. Create a clean Python environment and install the exact package versions we used.
+
+   Windows (Command Prompt or PowerShell):
+
+   ```
+   py -3.11 -m venv .venv
+   .venv\Scripts\activate
+   python -m pip install -r requirements.txt
+   ```
+
+   macOS or Linux:
+
+   ```
+   python3.11 -m venv .venv
+   source .venv/bin/activate
+   python -m pip install -r requirements.txt
+   ```
+
+4. Run the notebook from top to bottom:
+
+   ```
+   jupyter nbconvert --to notebook --execute Project_C_Code.ipynb --output Project_C_Code_run.ipynb
+   ```
+
+   This writes a new copy, `Project_C_Code_run.ipynb`, with all outputs. You can also open `Project_C_Code.ipynb` in VS Code or Jupyter, choose the `.venv` environment as the kernel and use *Restart and Run All*.
+
+5. Check the last cell. It should print `All 127 numbers quoted in the report match the code.`
+
+The run rebuilds the cleaned data in `2_cleaned_data/` (the files come out byte for byte the same as the ones in the repository) and writes the figures and result tables to `outputs/`.
+
+## What the notebook does
+
+| Part | What it does | Report section |
 | --- | --- | --- |
-| [`1_raw_data/`](1_raw_data/) | The original Eurostat downloads (8 datasets), unchanged, with checksums | [README](1_raw_data/README.md) |
-| [`2_cleaned_data/`](2_cleaned_data/) | The analysis-ready data: 244 EU regions x 2000-2024 | [README](2_cleaned_data/README.md) |
-| [`3_report_data_cleaning/`](3_report_data_cleaning/) | **Report 1:** how the data was cleaned and checked, with the evidence files | [Report 1](3_report_data_cleaning/REPORT_1_DATA_CLEANING.md) |
-| [`4_report_data_for_research_questions/`](4_report_data_for_research_questions/) | **Report 2:** which data matters for our research questions and how to use it | [Report 2](4_report_data_for_research_questions/REPORT_2_DATA_FOR_RESEARCH_QUESTIONS.md) |
-| [`5_code_data_cleaning/`](5_code_data_cleaning/) | **The data cleaning code** as one notebook and one script: raw data in, cleaned data out | [Notebook](5_code_data_cleaning/data_cleaning.ipynb) |
-| `config/`, `src/`, `scripts/`, `tests/` | The full data preparation pipeline (Python), with tests and evidence files | this README, below |
-| `docs/` | Decision log, data dictionary, AI-use log | [Decision log](docs/decision_log.md) |
+| 1 | Turns the raw Eurostat files into the cleaned panel and the region summary, with checks that stop the run if the data looks wrong | Data preparation and reproducibility |
+| 2 | Question 1 (spread of income and employment over time), Question 2 (catch-up regressions, Models 1 to 3), Question 3 (K-Means and Ward clustering), Question 4 (comparison of the two tests) | Method choice and execution; Interpretation of results |
+| 3 | Further models for Question 4: eight spread measures, the split of the change in spread into catch-up and shocks, quantile ratios, rank mobility, a Markov model and the between- and within-country model | Method choice and execution; Interpretation of results |
+| 4 | Tests the catch-up models on data they did not see: leave one country out, and train on 2000-2012 then test on 2012-2024, against a baseline with no catch-up | Method choice and execution |
+| 5 | Lists where the answer does not hold: countries whose regions moved apart, capital regions, and poorer regions that fell further behind | Interpretation of results |
+| 6 | Draws Figures 1 to 6 of the report | All sections |
+| 7 | Recomputes every number quoted in the report and checks it against the text | All sections |
 
-**Team members analysing the data:** read Report 2, then use the two files `2_cleaned_data/core_panel_wide.csv`
-and `2_cleaned_data/region_summary.csv`.
+## Folders
 
-## The data in one minute
+| Folder | What it holds |
+| --- | --- |
+| `1_raw_data/20261022T122700Z/` | The eight Eurostat downloads of 22 October 2026, unchanged, with a SHA-256 checksum for each file in `manifest.json`. This is the only input the notebook needs. |
+| `2_cleaned_data/` | The cleaned files: the panel of 244 regions by 25 years, the long table with Eurostat's quality flags, the indicator list and the one-row-per-region summary. |
+| `outputs/` | Created by the notebook: `figures/` for Figures 1 to 6, `rq4/` for the Question 4 results, plus `heldout_evaluation.csv`, `regions_falling_behind.csv` and `report_numbers_check.csv`. |
+| `3_report_data_cleaning/`, `4_report_data_for_research_questions/` | Two short reports on how the data was cleaned and which variables answer which question. |
+| `5_code_data_cleaning/` | The data cleaning step on its own, as a notebook and as a plain script. Part 1 of `Project_C_Code.ipynb` contains the same code. |
+| `config/`, `src/`, `scripts/`, `tests/` | The original data pipeline with 48 automated tests (see below). |
+| `docs/` | Decision log (why each cleaning choice was made), data dictionary and AI-use log. |
 
-* 244 EU regions (NUTS2, 2024 boundaries), years 2000-2024, 8 indicators per region and year.
-* Income: GDP per head in PPS. Growth: real GDP per head growth, ready in `region_summary.csv`.
-* Nothing estimated: an empty cell means Eurostat has no value.
-* Gaps in GDP per head (Belgium 2000-2002, Romania 2002-2011, Mayotte 2000-2013) are handled with flag columns
-  that say which regions to use in each test.
+## The data
 
-## Rebuild the cleaned data
+All data comes from Eurostat's regional statistics, through its SDMX 2.1 dissemination API.
 
-Quickest way: run the notebook `5_code_data_cleaning/data_cleaning.ipynb`, or
-`python 5_code_data_cleaning/data_cleaning.py` (needs only pandas).
+| Dataset | What it measures | Used for |
+| --- | --- | --- |
+| `nama_10r_2gdp` | GDP per head, euro and PPS | Income level |
+| `nama_10r_2gvagr` | Real GDP (volume index) | Real growth |
+| `nama_10r_3popgdp` | Average population | Growth per person |
+| `nama_10r_3empers` | Jobs by sector | Sector shares |
+| `lfst_r_lfe2emprt` | Employment rate | Employment |
+| `yth_empl_110` | Youth unemployment rate | Supporting data |
+| `lfst_r_lfu3rt` | Unemployment by education | Checked, not used |
+| `demo_r_d2jan` | Population on 1 January | Checked, not used |
 
-Full pipeline with tests and evidence files (requires Python 3.11 or newer):
+No value was estimated, filled in or set to zero. An empty cell means Eurostat has no value. GDP per head is missing for Belgium (2000-2002), Romania (2002-2011) and Mayotte (2000-2013), so each test uses only the regions that have the data it needs.
 
-```bash
-python -m venv .venv
-# Windows: .venv\Scripts\activate     macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-pip install -e .
-python -m pytest                                          # 48 tests
-python -m euconv schema   --snapshot 20261022T122700Z     # evidence: dataset profiles
-python -m euconv coverage --snapshot 20261022T122700Z     # evidence: coverage tables
-python -m euconv core     --snapshot 20261022T122700Z     # the cleaned files in 2_cleaned_data/
+Eurostat revises its figures, so a new download may differ slightly from ours. The optional pipeline below can download a new snapshot with `python -m euconv acquire`.
+
+## Optional: the original data pipeline and its tests
+
+```
+python -m pip install -e .
+python -m pytest
+python -m euconv core --snapshot 20261022T122700Z
 ```
 
-Rebuilding from the stored snapshot reproduces the cleaned files exactly. `python -m euconv acquire` downloads
-Eurostat's latest figures into a new snapshot; these may be revised compared with the one used here.
+`pytest` runs 48 tests. The last command rebuilds `2_cleaned_data/` with the pipeline instead of the notebook; both give identical files.
 
-## Source
+## Use of AI
 
-Eurostat regional statistics, dissemination API (SDMX 2.1), downloaded 22 Oct 2026.
-Eurostat data may be reused with acknowledgement of the source.
+We used Claude (Anthropic) for parts of the work. The report's section "Declaration of AI use" and `docs/ai_use_log.md` say what it was used for and how the results were checked.

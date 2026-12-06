@@ -1,0 +1,5 @@
+model,beta,ci_low,ci_high,p_value,r_squared,n
+Between countries (25 countries),-2.067,-2.618,-1.516,0.0,0.675,25
+All regions together (224),-1.644,-2.207,-1.08,0.0,0.414,224
+Within countries,-0.077,-0.347,0.193,0.577,0.001,219
+"Within countries, capitals held apart",-0.431,-0.708,-0.155,0.002,0.058,219

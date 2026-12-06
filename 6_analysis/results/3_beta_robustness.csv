@@ -1,0 +1,7 @@
+,beta,std_error,ci_low,ci_high,p_value,r_squared,regions
+Headline: real growth 2000-2024,-1.528,0.247,-2.012,-1.045,0.0,0.354,232
+Start in 2003 (235 regions),-1.542,0.397,-2.319,-0.765,0.0,0.312,235
+Without Romania,-1.644,0.287,-2.207,-1.08,0.0,0.414,224
+Without Ireland and Luxembourg,-1.599,0.25,-2.088,-1.109,0.0,0.387,228
+Growth relative to EU average (PPS),-1.99,0.288,-2.555,-1.426,0.0,0.547,232
+"Relative growth, without Romania",-1.683,0.245,-2.163,-1.203,0.0,0.457,224
